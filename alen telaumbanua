@@ -1,0 +1,37 @@
+pel_tetap = 8000
+pel_tamu = 10000
+
+def main():
+    print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
+    print(" PEMBAYARAN ROGER'S PLAYSTATION & GAME")
+    print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
+    print("Apakah anda 1 atau 2 ? Jika 1 pelanggan tetap, jika 2 pelanggan tamu")
+    
+    pilihan = int(input())
+    
+    if pilihan == 1:
+        print("Anda pelanggan tetap")
+        jam_bermain = float(input("Jumlah jam bermain = "))
+        
+        if jam_bermain > 6:
+            diskon = (jam_bermain * pel_tetap) * 0.3
+            jlh_bayar = (jam_bermain * pel_tetap) - diskon
+            print("Jumlah pembayaran anda =", jlh_bayar)
+        else:
+            jlh_bayar = jam_bermain * pel_tetap
+            print("Jumlah pembayaran anda =", jlh_bayar)
+            
+    else:
+        print("Anda pelanggan tamu")
+        jam_bermain = float(input("Jumlah jam bermain = "))
+        
+        if jam_bermain > 6:
+            diskon = (jam_bermain * pel_tamu) * 0.3
+            jlh_bayar = (jam_bermain * pel_tamu) - diskon
+            print("Jumlah pembayaran anda =", jlh_bayar)      
+        else:
+            jlh_bayar = jam_bermain * pel_tamu
+            print("Jumlah pembayaran anda =", jlh_bayar)
+
+if __name__ == "__main__":
+    main()
